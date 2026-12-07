@@ -108,7 +108,7 @@ function CreateListing() {
       let location;
 
       if (geolocationEnabled) {
-        const apiKey = process.env.REACT_APP_OPENCAGE_API_KEY;
+        const apiKey = import.meta.env.VITE_OPENCAGE_API_KEY;
         const response = await axios.get(
           `https://api.opencagedata.com/geocode/v1/json?q=${encodeURIComponent(
             address
